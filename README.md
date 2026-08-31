@@ -6,8 +6,9 @@ Multilink de alta conversão para a unidade **Londrina (PR)** da **Consulting No
 
 ## 📌 Especificações da Unidade
 * **Cidade / Estado:** Londrina / PR
-* **Sócio-Diretor / Responsável:** José (José Roberto)
+* **Sócio-Diretor / Responsável:** José (José Roberto Lopes)
 * **WhatsApp Oficial:** [(43) 3026-1500](https://wa.me/554330261500)
+* **LinkedIn:** [José Roberto Lopes](https://www.linkedin.com/in/jrlopes/)
 * **Endereço da Unidade:** Av. Madre Leônia Milito, 1500 — Atsushi Yoshii Tower, Sala 306
 * **Site Oficial:** [https://www.consultingnow.com.br/](https://www.consultingnow.com.br/)
 * **Landing Page:** [https://lpconsultingnow.vercel.app/](https://lpconsultingnow.vercel.app/)
